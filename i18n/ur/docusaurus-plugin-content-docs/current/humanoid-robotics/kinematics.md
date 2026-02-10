@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
-title: Kinematics & Dynamics
-description: Mathematical foundations of robot motion - transformations, DH parameters, Jacobians, and dynamics
+title: کائینیمٹکس اور ڈائنامکس
+description: روبوٹ موشن کے ریاضیاتی بنیاد - ٹرانسفارمیشنز، DH پیرامیٹرز، جیکوبینز، اور ڈائنامکس
 keywords: [kinematics, dynamics, DH parameters, Jacobian, forward kinematics, inverse kinematics, Lagrangian]
 difficulty: intermediate
 estimated_time: 90 minutes
@@ -13,15 +13,15 @@ prerequisites: [embodiment, sensors-actuators, control-systems]
 tags: [mathematics, transformations, manipulators, motion-planning]
 ---
 
-# Kinematics & Dynamics
+# کائینیمٹکس اور ڈائنامکس
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Construct homogeneous transformation matrices for 3D rotations and translations | Apply |
 | **LO-2** | Calculate forward kinematics using Denavit-Hartenberg parameters | Apply |

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
-title: Robot Perception
-description: Sensing and understanding the world - from cameras and depth sensors to object recognition and SLAM
+title: روبوٹ پرسیپشن
+description: دنیا کو محسوس کرنا اور سمجھنا - کیمروں اور ڈیپتھ سینسرز سے لے کر آبجیکٹ ریکگنیشن اور SLAM تک
 keywords: [perception, computer vision, SLAM, point clouds, depth sensing, object detection, robotics]
 difficulty: intermediate
 estimated_time: 90 minutes
@@ -13,15 +13,15 @@ prerequisites: [sensors-actuators, kinematics]
 tags: [perception, vision, sensors, SLAM, point-clouds, object-recognition]
 ---
 
-# Robot Perception
+# روبوٹ پرسیپشن
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Explain the principles of depth sensing technologies and their trade-offs | Understand |
 | **LO-2** | Process 3D point cloud data for object detection and scene understanding | Apply |

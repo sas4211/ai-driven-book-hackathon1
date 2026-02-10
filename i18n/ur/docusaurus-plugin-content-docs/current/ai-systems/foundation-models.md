@@ -1,37 +1,37 @@
 ---
 sidebar_position: 3
-title: Foundation Models for Robotics
-description: Large-scale AI models applied to robotic systems
+title: روبوٹکس کے لیے فاؤنڈیشن ماڈلز
+description: روبوٹک سسٹمز میں بڑے پیمانے پر AI ماڈلز کا اطلاق
 keywords: [foundation models, transformers, vision-language, robotics, LLM]
 difficulty: advanced
 estimated_time: 90 minutes
 ---
 
-# Foundation Models for Robotics
+# روبوٹکس کے لیے فاؤنڈیشن ماڈلز
 
-:::note Chapter Status
-This chapter content will be generated using Claude Code following the chapter.schema.yaml specification.
+:::note باب کی حیثیت
+یہ باب Claude Code کے ذریعے chapter.schema.yaml وضاحت کے مطابق تیار کیا جائے گا۔
 :::
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-- **LO-1**: Explain how foundation models can be applied to robotics
-- **LO-2**: Implement vision-language models for robot perception
-- **LO-3**: Use LLMs for task planning and reasoning
-- **LO-4**: Evaluate the benefits and limitations of foundation models in robotics
+- **LO-1**: فاؤنڈیشن ماڈلز کو روبوٹکس میں کیسے استعمال کیا جا سکتا ہے اس کی وضاحت کریں
+- **LO-2**: روبوٹ ادراک کے لیے وژن-لینگویج ماڈلز کا نفاذ کریں
+- **LO-3**: کام کی منصوبہ بندی اور استدلال کے لیے LLMs کا استعمال کریں
+- **LO-4**: روبوٹکس میں فاؤنڈیشن ماڈلز کے فوائد اور محدودات کا جائزہ لیں
 
-## Chapter Outline
+## باب کا خاکہ
 
-1. What are Foundation Models?
-2. Vision Foundation Models
-3. Language Models for Robotics
-4. Vision-Language-Action Models
-5. RT-1, RT-2, and Beyond
-6. Open Problems
-7. Summary and Key Takeaways
+1. فاؤنڈیشن ماڈلز کیا ہیں؟
+2. وژن فاؤنڈیشن ماڈلز
+3. روبوٹکس کے لیے لینگویج ماڈلز
+4. وژن-لینگویج-ایکشن ماڈلز
+5. RT-1، RT-2، اور اس سے آگے
+6. کھلے مسائل
+7. خلاصہ اور اہم نکات
 
 ---
 
-*Full chapter content to be generated following spec-driven development workflow.*
+*مکمل باب کا مواد spec-driven development ورک فلو کے مطابق تیار کیا جائے گا۔*

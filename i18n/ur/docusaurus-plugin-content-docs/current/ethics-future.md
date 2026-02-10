@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
-title: Safety, Alignment & Human-Robot Interaction
-description: Ethical considerations and future directions in physical AI and humanoid robotics
+title: حفاظت، موافقت اور انسان روبوٹ تفاعل
+description: فزیکل AI اور ہیومنائیڈ روبوٹکس میں اخلاقیات اور مستقبل کی سمتوں پر غور
 keywords: [safety, alignment, ethics, HRI, human-robot interaction, robot safety, AI ethics]
 difficulty: intermediate
 estimated_time: 75 minutes
@@ -13,15 +13,15 @@ prerequisites: [embodiment, control-systems, rl]
 tags: [ethics, safety, HRI, alignment, policy, future]
 ---
 
-# Safety, Alignment & Human-Robot Interaction
+# حفاظت، موافقت اور انسان روبوٹ تفاعل
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Identify and categorize safety requirements for robots operating in human environments | Analyze |
 | **LO-2** | Explain the alignment problem and its unique manifestations in physical AI systems | Understand |

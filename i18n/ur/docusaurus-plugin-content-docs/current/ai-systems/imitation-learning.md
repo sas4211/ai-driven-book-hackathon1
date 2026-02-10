@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
-title: Imitation Learning
-description: Learning robot skills from demonstrations - behavioral cloning, DAgger, inverse RL, and learning from human teachers
+title: امیٹیشن لرننگ
+description: مظاہرے سے روبوٹ مہارتوں کو سیکھنا - بیہیویرل کلوننگ، DAgger، انورس RL، اور انسان استادوں سے سیکھنا
 keywords: [imitation learning, behavioral cloning, learning from demonstration, DAgger, inverse RL, GAIL]
 difficulty: intermediate
 estimated_time: 90 minutes
@@ -13,15 +13,15 @@ prerequisites: [rl, supervised-learning]
 tags: [imitation-learning, behavioral-cloning, demonstrations, inverse-rl, robotics]
 ---
 
-# Imitation Learning
+# امیٹیشن لرننگ
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Explain when imitation learning is preferable to reinforcement learning | Understand |
 | **LO-2** | Implement behavioral cloning for robot manipulation tasks | Apply |

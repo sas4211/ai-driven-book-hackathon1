@@ -1,39 +1,39 @@
 ---
 sidebar_position: 1
-title: ROS 2 Fundamentals
-description: Hands-on introduction to the Robot Operating System 2
+title: ROS 2 بنیادی اصولات
+description: روبوٹ آپریٹنگ سسٹم 2 کا عملی تعارف
 keywords: [ROS 2, robotics, middleware, nodes, topics]
 difficulty: beginner
 estimated_time: 120 minutes
 lab: true
 ---
 
-# ROS 2 Fundamentals
+# ROS 2 بنیادی اصولات
 
-:::note Lab Chapter
-This is a hands-on lab chapter. Ensure you have ROS 2 installed before proceeding.
+:::note لیب باب
+یہ ایک عملی لیب باب ہے۔ آگے بڑھنے سے پہلے یقینی بنائیں کہ ROS 2 انسٹال ہے۔
 :::
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this lab, you will be able to:
+اس لیب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-- **LO-1**: Set up a ROS 2 development environment
-- **LO-2**: Create ROS 2 packages with nodes and topics
-- **LO-3**: Implement publishers and subscribers in Python
-- **LO-4**: Use ROS 2 tools for debugging and visualization
+- **LO-1**: ROS 2 ڈویلپمنٹ ماحول سیٹ اپ کریں
+- **LO-2**: ROS 2 پیکجز بنائیں نیوز اور ٹاپکس کے ساتھ
+- **LO-3**: Python میں publishers اور subscribers کا نفاذ کریں
+- **LO-4**: ROS 2 ٹولز کا استعمال کریں ڈیبگنگ اور وژولائزیشن کے لیے
 
-## Lab Outline
+## لیب کا خاکہ
 
-1. ROS 2 Installation and Setup
-2. Understanding ROS 2 Architecture
-3. Creating Your First Package
-4. Publishers and Subscribers
-5. Services and Actions
+1. ROS 2 انسٹالیشن اور سیٹ اپ
+2. ROS 2 آرکیٹیکچر کو سمجھنا
+3. اپنا پہلا پیکج بنانا
+4. Publishers اور Subscribers
+5. Services اور Actions
 6. Launch Files
-7. Visualization with RViz2
-8. Summary and Exercises
+7. RViz2 کے ساتھ وژولائزیشن
+8. خلاصہ اور مشقیں
 
 ---
 
-*Full lab content to be generated following spec-driven development workflow.*
+*مکمل لیب کا مواد spec-driven development ورک فلو کے مطابق تیار کیا جائے گا۔*

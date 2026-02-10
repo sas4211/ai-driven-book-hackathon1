@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
-title: Bipedal Locomotion
-description: The art and science of walking robots - from balance fundamentals to dynamic gaits
+title: دو پایوں والی لوکوموشن
+description: چلنے والے روبوٹس کا فن اور سائنس - توازن کی بنیادی باتوں سے لے کر متحرک گیٹس تک
 keywords: [bipedal locomotion, walking, balance, ZMP, humanoid, gait, CPG, LIPM]
 difficulty: advanced
 estimated_time: 90 minutes
@@ -13,15 +13,15 @@ prerequisites: [kinematics, control-systems]
 tags: [locomotion, balance, walking, humanoid, dynamics]
 ---
 
-# Bipedal Locomotion
+# دو پایوں والی لوکوموشن
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Describe the phases of human walking gait and their biomechanical functions | Understand |
 | **LO-2** | Calculate the Zero Moment Point (ZMP) and apply it for stability analysis | Apply |

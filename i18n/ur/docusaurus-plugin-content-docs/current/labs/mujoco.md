@@ -1,39 +1,39 @@
 ---
 sidebar_position: 3
-title: MuJoCo Physics Simulation
-description: Physics simulation for robotics research with MuJoCo
+title: MuJoCo فزکس سمیلیشن
+description: MuJoCo کے ساتھ روبوٹکس ریسرچ کے لیے فزکس سمیلیشن
 keywords: [MuJoCo, physics simulation, robotics, DeepMind]
 difficulty: intermediate
 estimated_time: 90 minutes
 lab: true
 ---
 
-# MuJoCo Physics Simulation
+# MuJoCo فزکس سمیلیشن
 
-:::note Lab Chapter
-This is a hands-on lab chapter. MuJoCo is free and open-source.
+:::note لیب باب
+یہ ایک عملی لیب باب ہے۔ MuJoCo مفت اور اوپن سورس ہے۔
 :::
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this lab, you will be able to:
+اس لیب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-- **LO-1**: Install and configure MuJoCo for robotics research
-- **LO-2**: Create robot models using MJCF format
-- **LO-3**: Run physics simulations and extract data
-- **LO-4**: Integrate MuJoCo with RL training pipelines
+- **LO-1**: MuJoCo کو روبوٹکس ریسرچ کے لیے انسٹال اور کنفیگر کریں
+- **LO-2**: MJFC فارمیٹ کا استعمال کرتے ہوئے روبوٹ ماڈلز بنائیں
+- **LO-3**: فزکس سمیلیشنز چلائیں اور ڈیٹا نکالیں
+- **LO-4**: MuJoCo کو RL ٹریننگ پائپ لائنز کے ساتھ انٹیگریٹ کریں
 
-## Lab Outline
+## لیب کا خاکہ
 
-1. MuJoCo Installation
-2. MJCF Model Format
-3. Creating Robot Models
-4. Running Simulations
-5. Python Bindings
-6. Integration with Gymnasium
-7. Training RL Agents
-8. Summary and Exercises
+1. MuJoCo انسٹالیشن
+2. MJCF ماڈل فارمیٹ
+3. روبوٹ ماڈلز بنانا
+4. سمیلیشنز چلانا
+5. Python بائنڈنگز
+6. Gymnasium کے ساتھ انٹیگریشن
+7. RL ایجنٹس کی تربیت
+8. خلاصہ اور مشقیں
 
 ---
 
-*Full lab content to be generated following spec-driven development workflow.*
+*مکمل لیب کا مواد spec-driven development ورک فلو کے مطابق تیار کیا جائے گا۔*

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
-title: Reinforcement Learning for Robotics
-description: Learning robot control through trial and error - from MDPs and policy gradients to deep RL for continuous control
+title: روبوٹکس کے لیے ری انفورسمنٹ لرننگ
+description: آزمائش اور غلطی کے ذریعے روبوٹ کنٹرول سیکھنا - MDPs اور پالیسی گریڈینٹس سے لے کر مسلسل کنٹرول کے لیے ڈیپ RL تک
 keywords: [reinforcement learning, RL, policy gradient, actor-critic, PPO, SAC, robotics, continuous control]
 difficulty: advanced
 estimated_time: 120 minutes
@@ -13,21 +13,21 @@ prerequisites: [control-systems, kinematics, probability]
 tags: [reinforcement-learning, deep-rl, policy-gradient, robotics, continuous-control]
 ---
 
-# Reinforcement Learning for Robotics
+# روبوٹکس کے لیے ری انفورسمنٹ لرننگ
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
-| **LO-1** | Formulate robot control problems as Markov Decision Processes | Apply |
-| **LO-2** | Explain the differences between value-based and policy-based RL methods | Understand |
-| **LO-3** | Implement policy gradient algorithms for continuous action spaces | Apply |
-| **LO-4** | Apply actor-critic methods (PPO, SAC) to robot learning tasks | Apply |
-| **LO-5** | Design reward functions that produce desired robot behaviors | Create |
+| **LO-1** | روبوٹ کنٹرول مسائل کو مارکووا ڈسیژن پروسیسز کے طور پر تشکیل دیں | اطلاق |
+| **LO-2** | ویلیو بیسڈ اور پالیسی بیسڈ RL طریقوں کے درمیان فرق کی وضاحت کریں | سمجھنا |
+| **LO-3** | مسلسل ایکشن اسپیسز کے لیے پالیسی گریڈینٹ الگورتھمز کا نفاذ کریں | اطلاق |
+| **LO-4** | روبوٹ لرننگ ٹاسکس کے لیے ایکٹر کریٹک طریقے (PPO، SAC) کا اطلاق کریں | اطلاق |
+| **LO-5** | ایسی ریوارڈ فنکشنز ڈیزائن کریں جو مطلوبہ روبوٹ رویوں کو پیدا کریں | تخلیق |
 
 </div>
 

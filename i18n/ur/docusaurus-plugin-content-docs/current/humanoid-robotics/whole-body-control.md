@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
-title: Whole-Body Control
-description: Coordinating all degrees of freedom for complex manipulation while maintaining balance and satisfying constraints
+title: ہول باڈی کنٹرول
+description: پیچیدہ مینوپلیشن کے لیے تمام ڈگریز آف فریڈم کو کوآرڈینیٹ کرنا جبکہ توازن برقرار رکھنا اور پابندیوں کو پورا کرنا
 keywords: [whole-body control, task-space, operational space, QP, humanoid, redundancy, prioritized control]
 difficulty: advanced
 estimated_time: 90 minutes
@@ -10,10 +10,10 @@ part_id: part-2-humanoid-robotics
 author: Claude Code
 last_updated: 2026-01-20
 prerequisites: [kinematics, locomotion, control-systems]
-tags: [whole-body-control, task-space, QP, constraints, humanoid, balance]
+tags: [whole-body control, task-space, QP, constraints, humanoid, balance]
 ---
 
-# Whole-Body Control
+# ہول باڈی کنٹرول
 
 <div className="learning-objectives">
 

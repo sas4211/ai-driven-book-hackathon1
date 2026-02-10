@@ -9,14 +9,13 @@ const config: Config = {
   tagline: 'From Foundations to Embodied Intelligence',
   favicon: 'img/favicon.ico',
 
-  // GitHub Pages deployment configuration
-  url: 'https://your-username.github.io',
-  baseUrl: '/physical-ai-textbook/',
+  // GitHub Pages deployment configuration (for reference only)
+  // url: 'https://your-username.github.io',
+  // baseUrl: '/physical-ai-textbook/',
 
-  // GitHub Pages deployment settings
-  organizationName: 'your-username', // GitHub org/user name
-  projectName: 'physical-ai-textbook', // Repo name
-  deploymentBranch: 'gh-pages',
+  // Vercel deployment configuration
+  url: 'https://your-project.vercel.app',
+  baseUrl: '/',
   trailingSlash: false,
 
   onBrokenLinks: 'throw',

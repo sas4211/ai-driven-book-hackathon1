@@ -1,39 +1,39 @@
 ---
 sidebar_position: 2
-title: NVIDIA Isaac Sim
-description: Robot simulation with NVIDIA's Isaac Sim platform
+title: NVIDIA آئزک سم
+description: NVIDIA کے آئزک سم پلیٹ فارم کے ساتھ روبوٹ سمیلیشن
 keywords: [Isaac Sim, NVIDIA, simulation, robotics, Omniverse]
 difficulty: intermediate
 estimated_time: 120 minutes
 lab: true
 ---
 
-# NVIDIA Isaac Sim
+# NVIDIA آئزک سم
 
-:::note Lab Chapter
-This is a hands-on lab chapter. Requires NVIDIA GPU with RTX support.
+:::note لیب باب
+یہ ایک عملی لیب باب ہے۔ NVIDIA GPU با RSTX سپورٹ درکار ہے۔
 :::
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this lab, you will be able to:
+اس لیب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-- **LO-1**: Navigate the Isaac Sim interface and workflow
-- **LO-2**: Import and configure robot models (URDF/USD)
-- **LO-3**: Set up simulation environments for robot testing
-- **LO-4**: Integrate Isaac Sim with ROS 2
+- **LO-1**: آئزک سم انٹرفیس اور ورک فلو میں نیویگیٹ کریں
+- **LO-2**: روبوٹ ماڈلز درآمد اور کنفیگر کریں (URDF/USD)
+- **LO-3**: روبوٹ ٹیسٹنگ کے لیے سمیلیشن ماحول سیٹ up کریں
+- **LO-4**: آئزک سم کو ROS 2 کے ساتھ انٹیگریٹ کریں
 
-## Lab Outline
+## لیب کا خاکہ
 
-1. Isaac Sim Installation
-2. Interface Overview
-3. Working with Robots
-4. Environment Creation
-5. Physics Configuration
-6. ROS 2 Bridge
-7. Reinforcement Learning Integration
-8. Summary and Exercises
+1. آئزک سم انسٹالیشن
+2. انٹرفیس کا جائزہ
+3. روبوٹس کے ساتھ کام کرنا
+4. ماحول کی تخلیق
+5. فزکس کی ترتیب
+6. ROS 2 بریج
+7. ری انفورسمنٹ لرننگ انٹیگریشن
+8. خلاصہ اور مشقیں
 
 ---
 
-*Full lab content to be generated following spec-driven development workflow.*
+*مکمل لیب کا مواد spec-driven development ورک فلو کے مطابق تیار کیا جائے گا۔*

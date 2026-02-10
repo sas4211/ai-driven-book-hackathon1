@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
-title: Dexterous Manipulation
-description: The science of robotic grasping and manipulation - from contact mechanics to learning-based control
+title: ہنر مند مینوپلیشن
+description: روبوٹک گریسپنگ اور مینوپلیشن کا سائنس - رابطہ میکانکس سے لے کر لرننگ بیسڈ کنٹرول تک
 keywords: [manipulation, grasping, dexterous hands, contact mechanics, force closure, robotics]
 difficulty: advanced
 estimated_time: 90 minutes
@@ -13,15 +13,15 @@ prerequisites: [kinematics, control-systems]
 tags: [manipulation, grasping, contact, hands, force-control]
 ---
 
-# Dexterous Manipulation
+# ہنر مند مینوپلیشن
 
 <div className="learning-objectives">
 
-## Learning Objectives
+## سیکھنے کے مقاصد
 
-After completing this chapter, you will be able to:
+اس باب کو مکمل کرنے کے بعد، آپ اس قابل ہوں گے:
 
-| ID | Objective | Bloom's Level |
+| ID | مقصد | Bloom's Level |
 |----|-----------|---------------|
 | **LO-1** | Classify grasp types according to standard taxonomies and select appropriate grasps for given objects | Analyze |
 | **LO-2** | Analyze grasp stability using force closure and form closure criteria | Analyze |
